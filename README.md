@@ -1,6 +1,11 @@
 # نواة وكيل الذكاء الاصطناعي الديناميكي
 ## Dynamic AI Agent Kernel
 
+<p align="right">
+  <a href="README.md"><b>العربية</b></a> |
+  <a href="README_EN.md"><b>English</b></a>
+</p>
+
 ![Python](https://img.shields.io/badge/python-3.11+-blue.svg)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.104+-green.svg)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-blue.svg)
