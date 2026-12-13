@@ -11,6 +11,66 @@
 
 ---
 
+# Dynamic AI Agent Kernel
+
+A modular, production-oriented AI agent platform designed to support multi-user environments, dynamic model orchestration, and advanced workflow automation.
+
+The system is built with FastAPI, PostgreSQL, Redis, Celery, and Docker, and provides a flexible architecture for integrating multiple language models, tools, memory systems, and execution strategies.
+
+## Key Features
+
+- Dynamic LLM management with model configuration stored in the database
+- Dynamic tool registry and runtime tool selection
+- Multi-layer memory architecture with short-term, medium-term, and long-term memory
+- Semantic memory retrieval using vector embeddings and pgvector
+- AI planning and execution pipeline with dedicated Planner, Executor, and Orchestrator components
+- Hierarchical tool system supporting specialized sub-agents and complex workflows
+- Self-evaluation and self-correction mechanisms for improving execution quality
+- Real-time streaming responses
+- Cost tracking and accounting for model and tool usage
+- Distributed tracing, metrics collection, and system observability using OpenTelemetry
+- REST API with automatic OpenAPI documentation
+- Docker-ready deployment architecture
+
+## Architecture
+
+The platform follows a layered architecture centered around an Orchestrator that manages the entire request lifecycle.
+
+Key components include:
+
+- **Orchestrator**: Coordinates end-to-end execution.
+- **Planner**: Converts natural language requests into execution plans.
+- **Executor**: Executes tasks while managing dependencies and execution order.
+- **Memory System**: Provides semantic retrieval and contextual augmentation.
+- **Tool Framework**: Supports both traditional and advanced hierarchical tools.
+- **Observability Layer**: Captures metrics, traces, performance indicators, and error analytics.
+
+## Technical Highlights
+
+- FastAPI & Python 3.11
+- PostgreSQL + pgvector
+- Redis caching and message brokering
+- Celery background processing
+- Docker containerization
+- OpenTelemetry observability
+- Async-first architecture
+- Multi-agent workflow support
+
+## Design Goals
+
+The project was designed with four primary objectives:
+
+1. Scalability through modular architecture.
+2. Extensibility through dynamic models and tools.
+3. Reliability through monitoring, tracing, testing, and self-correction.
+4. Intelligence through memory retrieval, planning, and tool orchestration.
+
+## My Role
+
+I designed and implemented the system architecture, API layer, orchestration workflow, memory management approach, observability framework, and dynamic model/tool management strategy. The project reflects my interest in building AI-powered software systems that combine strong engineering principles with practical LLM workflows.
+
+---
+
 ## المميزات الرئيسية
 
 ### 🔧 **بنية ديناميكية بالكامل**
